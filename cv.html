@@ -1,138 +1,129 @@
-<!doctype html>
-<html lang="en" dir="ltr">
+<!DOCTYPE html>
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Jason Sami — CV</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<meta name="description" content="Jason Sami — Artificial Intelligence student at Aqaba University. Arabic NLP, retrieval and Python services.">
 <style>
-  :root {
-    --ink: #16150f;
-    --ink-2: #3f3b33;
-    --muted: #6d675a;
-    --line: #d9d3c5;
-    --accent: #0e5a48;
-    --mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
-  }
-  @page { size: A4; margin: 14mm 15mm; }
+  :root { --ink:#16150f; --body:#26241d; --muted:#6d675a; --line:#d9d3c5; --accent:#0e5a48; }
+  @page { size: A4; margin: 11mm 15mm 9mm 15mm; }
   * { box-sizing: border-box; }
+  html, body { margin:0; padding:0; }
   body {
-    margin: 0 auto;
-    max-width: 46rem;
-    padding: 2rem 1.5rem 3rem;
-    background: #fff;
-    color: var(--ink);
-    font-family: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
-    font-size: 10.5pt;
-    line-height: 1.5;
-    -webkit-font-smoothing: antialiased;
+    background:#fff; color:var(--body);
+    font-family: "Carlito", Calibri, "Liberation Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+    font-size: 9.7pt; line-height: 1.36; -webkit-font-smoothing: antialiased;
   }
+  .sheet { max-width: 180mm; margin: 0 auto; padding: 10mm 0 6mm; }
   a { color: var(--accent); text-decoration: none; }
-  header { border-bottom: 2px solid var(--ink); padding-bottom: .7rem; margin-bottom: 1.1rem; }
-  h1 { margin: 0; font-size: 21pt; letter-spacing: -.02em; font-weight: 700; }
-  .role { margin: .15rem 0 0; font-size: 10.5pt; color: var(--ink-2); font-weight: 500; }
-  .contact { margin: .45rem 0 0; font-size: 9pt; color: var(--muted); display: flex; flex-wrap: wrap; gap: .2rem .9rem; }
+  header { border-bottom: 1.4pt solid var(--ink); padding-bottom: 3.2pt; }
+  h1 { margin:0; font-size:21pt; line-height:1.05; letter-spacing:-.02em; color:var(--ink); font-weight:700; }
+  .tagline { margin:2pt 0 0; font-size:10pt; color:var(--body); }
+  .contact { margin:3.4pt 0 0; font-size:9pt; color:var(--muted); }
+  .links-line { margin:1.6pt 0 0; font-size:9pt; }
+  .links-line .sep { color:var(--muted); }
   h2 {
-    margin: 1.15rem 0 .45rem;
-    font-size: 8.5pt;
-    letter-spacing: .12em;
-    text-transform: uppercase;
-    color: var(--muted);
-    font-weight: 600;
-    border-bottom: 1px solid var(--line);
-    padding-bottom: .2rem;
+    margin: 9.2pt 0 3.2pt; padding-bottom: 1.6pt; font-size: 9pt; font-weight:700;
+    letter-spacing:.13em; text-transform:uppercase; color:var(--accent);
+    border-bottom: .6pt solid #bfb9a8;
   }
-  p { margin: 0 0 .5rem; }
-  ul { margin: 0; padding-inline-start: 1.05rem; }
-  li { margin-bottom: .3rem; }
-  .edu-line { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
-  .edu-line b { font-weight: 600; }
-  .edu-line span { color: var(--muted); font-size: 9pt; }
-  .proj { margin-bottom: .55rem; }
-  .proj-head { display: flex; align-items: baseline; gap: .5rem; flex-wrap: wrap; }
-  .proj-head b { font-weight: 600; }
-  .proj-head a { font-family: var(--mono); font-size: 8.6pt; }
-  .num { font-family: var(--mono); font-size: 8.6pt; color: var(--accent); }
-  .proj p { margin: .05rem 0 0; color: var(--ink-2); }
-  .skills { display: grid; grid-template-columns: 8.5rem 1fr; gap: .3rem .8rem; font-size: 9.5pt; }
-  .skills dt { color: var(--muted); font-weight: 500; }
-  .skills dd { margin: 0; }
-  .note { margin-top: 1rem; font-size: 8.6pt; color: var(--muted); border-top: 1px solid var(--line); padding-top: .5rem; }
-  .print-hint {
-    position: fixed; inset-inline-start: 1rem; bottom: 1rem;
-    background: var(--accent); color: #fff; font-size: 9pt;
-    padding: .5rem .8rem; border-radius: 999px;
-  }
-  @media print {
-    body { padding: 0; max-width: none; font-size: 10pt; }
-    .print-hint { display: none; }
-    a { color: var(--ink); }
-  }
+  p { margin:0; }
+  .proj { margin-top: 4.6pt; }
+  .proj:first-of-type { margin-top: 1pt; }
+  .ph { font-size: 9.8pt; color:var(--ink); }
+  .ph b { font-weight:700; }
+  .dot { color:var(--muted); font-size:8.6pt; margin:0 4pt; }
+  .slug { font-size:8.6pt; }
+  .pd { margin-top: 1pt; font-size:9.4pt; }
+  .sk { margin-top: 2pt; font-size:9.4pt; }
+  .sk:first-of-type { margin-top: 1pt; }
+  .sk b { color:var(--ink); font-weight:700; }
+  .cert { display:flex; justify-content:space-between; gap:10pt; margin-top:1.8pt; font-size:9.2pt; }
+  .cert:first-of-type { margin-top:1pt; }
+  .cert b { color:var(--ink); font-weight:700; }
+  .cert .cred { color:var(--muted); font-size:8.6pt; }
+  .cert .when { color:var(--muted); white-space:nowrap; font-size:9pt; }
+  .edu { display:flex; justify-content:space-between; gap:10pt; font-size:9.8pt; }
+  .edu b { color:var(--ink); font-weight:700; }
+  .edu .place { color:var(--muted); font-size:9pt; }
+  .edu .when { color:var(--muted); white-space:nowrap; font-size:9pt; }
+  .focus { color:var(--muted); font-size:9pt; margin-top:1pt; }
+  .linkrows { margin-top:1pt; font-size:9pt; }
+  .linkrows p + p { margin-top:1.6pt; }
+  .linkrows .sep { color:var(--muted); }
+  .note { margin-top:6pt; padding-top:4pt; border-top:.5pt solid var(--line); color:var(--muted); font-size:8.5pt; }
+  .dl { display:inline-block; margin-top:10pt; font-size:9pt; border:1px solid var(--accent); padding:4pt 8pt; border-radius:3pt; }
+  @media print { .screen-only { display:none !important; } .sheet { padding:0; max-width:none; } }
+  @media screen { body { background:#f4f2ec; } .sheet { background:#fff; padding:10mm 12mm 8mm; margin:16pt auto; box-shadow:0 1pt 14pt rgba(0,0,0,.10); } }
 </style>
 </head>
 <body>
-<div class="print-hint">Print or save as PDF · Ctrl/Cmd + P</div>
+<div class="sheet">
+  <header>
+    <h1>Jason Sami</h1>
+    <p class="tagline">Artificial Intelligence student · Arabic NLP and retrieval · Python services</p>
+    <p class="contact">Aqaba, Jordan · Egyptian national · +20 127 033 6839 · jason.sami.tawfik@gmail.com</p>
+    <p class="links-line"><a href="https://github.com/cleversami9-bit">github.com/cleversami9-bit</a><span class="sep"> · </span><a href="https://cleversami9-bit.github.io/Jason-portfolio/">cleversami9-bit.github.io/Jason-portfolio</a><span class="sep"> · </span><a href="https://www.linkedin.com/in/jason-sami-839452457">linkedin.com/in/jason-sami-839452457</a></p>
+  </header>
 
-<header>
-  <h1>Jason Sami</h1>
-  <p class="role">AI undergraduate · Arabic-first NLP and retrieval · Python services</p>
-  <p class="contact">
-    <span>github.com/cleversami9-bit</span>
-    <span>linkedin.com/in/jason-sami-839452457</span>
-    <span>jason.sami.Tawfik@gmail.com</span>
-  </p>
-</header>
+  <h2>Profile</h2>
+  <p>Third-year Artificial Intelligence student at Aqaba University. I build Arabic-first machine learning and the services around it: a news classifier at 94.68% accuracy, digit recognition at 98.94%, retrieval at hit@1 0.944. Projects ship with tests, and most run as FastAPI services in Docker. Looking for a paid internship or junior role in ML or backend, remote or in Jordan.</p>
 
-<h2>Summary</h2>
-<p>Third-year Artificial Intelligence student at Aqaba University. I build systems that work on Arabic text first: retrieval with cited answers, text classification, and FastAPI services, each shipped with tests and with evaluation numbers taken from a real run of the code. Looking for a paid internship or junior role in machine learning or backend, remote or in Jordan.</p>
+  <h2>Education</h2>
+  <p class="edu"><span><b>BSc Artificial Intelligence, Aqaba University</b> <span class="place">· Aqaba, Jordan</span></span><span class="when">Third year · expected 2028</span></p>
+  <p class="focus">Focus: Arabic natural language processing, retrieval and evaluation, applied machine learning.</p>
 
-<h2>Education</h2>
-<div class="edu-line">
-  <b>BSc Artificial Intelligence, Aqaba University</b>
-  <span>Third year, in progress</span>
+  <h2>Projects</h2>
+      <div class="proj">
+        <p class="ph"><b>Arabic News Classifier</b><span class="dot">·</span><a class="slug" href="https://github.com/cleversami9-bit/arabic-news-classifier">github.com/cleversami9-bit/arabic-news-classifier</a></p>
+        <p class="pd">Seven-way classification over the real SANAD corpus (141,807 articles), TF-IDF into a linear model and exported to run in the browser: 94.68% accuracy and 0.9386 macro F1 on 7,091 held-out articles.</p>
+      </div>
+      <div class="proj">
+        <p class="ph"><b>Arabic Document Assistant</b><span class="dot">·</span><a class="slug" href="https://github.com/cleversami9-bit/arabic-document-assistant">github.com/cleversami9-bit/arabic-document-assistant</a></p>
+        <p class="pd">Answers questions over Arabic documents with one sentence copied verbatim plus its document, chunk and character span, so an answer cannot be invented: hit@1 0.944, MRR 0.972 on a 36-question gold set.</p>
+      </div>
+      <div class="proj">
+        <p class="ph"><b>Handwritten Arabic-Indic Digit Recognition</b><span class="dot">·</span><a class="slug" href="https://github.com/cleversami9-bit/arabic-ocr">github.com/cleversami9-bit/arabic-ocr</a></p>
+        <p class="pd">HOG features written from scratch in numpy, three classifiers compared on the real MADBase set: 98.94% accuracy on 9,999 test images, with the model's mistakes shown beside its hits.</p>
+      </div>
+      <div class="proj">
+        <p class="ph"><b>Churn Baseline</b><span class="dot">·</span><a class="slug" href="https://github.com/cleversami9-bit/churn-baseline">github.com/cleversami9-bit/churn-baseline</a></p>
+        <p class="pd">Churn service on IBM's public Telco data (7,043 customers), the decision threshold chosen on out-of-fold predictions only: ROC AUC 0.840 held out, with a model card recording the data hash.</p>
+      </div>
+      <div class="proj">
+        <p class="ph"><b>MovieLens Recommender</b><span class="dot">·</span><a class="slug" href="https://github.com/cleversami9-bit/movielens-recommender">github.com/cleversami9-bit/movielens-recommender</a></p>
+        <p class="pd">Popularity, item-item collaborative filtering and SVD under one protocol, the last 10 ratings of every user held out and the full catalogue ranked: Recall@10 0.061, about 40% above popularity.</p>
+      </div>
+      <div class="proj">
+        <p class="ph"><b>Arabic BM25 Search</b><span class="dot">·</span><a class="slug" href="https://github.com/cleversami9-bit/arabic-bm25-search">github.com/cleversami9-bit/arabic-bm25-search</a></p>
+        <p class="pd">BM25 written from the formula in plain Python: JSONL index, Arabic normalisation, search CLI, 13 tests, no dependencies.</p>
+      </div>
+      <div class="proj">
+        <p class="ph"><b>Ticket Classifier API</b><span class="dot">·</span><a class="slug" href="https://github.com/cleversami9-bit/ticket-classifier-api">github.com/cleversami9-bit/ticket-classifier-api</a></p>
+        <p class="pd">The Arabic ticket classifier over HTTP, model loaded once at startup: 422 on bad input, 503 when the model is missing, 4 tests.</p>
+      </div>
+
+  <h2>Skills</h2>
+      <p class="sk"><b>Languages:</b> Python, SQL, JavaScript, HTML, CSS</p>
+      <p class="sk"><b>Machine learning and NLP:</b> scikit-learn, numpy, pandas, TF-IDF, BM25, HOG features, cross-validation, threshold selection, retrieval evaluation (P@k, MAP, MRR, nDCG), model cards</p>
+      <p class="sk"><b>Backend:</b> FastAPI, uvicorn, Docker, pytest, GitHub Actions, SQLite, REST APIs, input validation</p>
+      <p class="sk"><b>Tooling:</b> Git and GitHub, Linux, WSL, ruff, mypy</p>
+      <p class="sk"><b>Spoken:</b> Arabic (native), English (professional working)</p>
+
+  <h2>Certifications</h2>
+      <p class="cert"><span><b>HCCDA-AI (Huawei Certified Developer Associate)</b> · Huawei ICT Academy<span class="cred"> · Credential ID ICT20261210000054</span></span><span class="when">December 2026</span></p>
+      <p class="cert"><span><b>Operating Systems Basics</b> · Cisco Networking Academy</span><span class="when">December 2026</span></p>
+      <p class="cert"><span><b>Machine Learning for Beginners</b> · SoloLearn</span><span class="when">December 2025</span></p>
+      <p class="cert"><span><b>Vibe Coding</b> · SoloLearn</span><span class="when">December 2025</span></p>
+
+  <h2>Links</h2>
+  <div class="linkrows">
+    <p><a href="https://github.com/cleversami9-bit">GitHub: github.com/cleversami9-bit</a><span class="sep"> · </span><a href="https://cleversami9-bit.github.io/Jason-portfolio/">Portfolio: cleversami9-bit.github.io/Jason-portfolio</a></p>
+    <p><a href="https://www.linkedin.com/in/jason-sami-839452457">LinkedIn: linkedin.com/in/jason-sami-839452457</a><span class="sep"> · </span><a href="mailto:jason.sami.tawfik@gmail.com">jason.sami.tawfik@gmail.com</a></p>
+  </div>
+  <p class="note">Every number on this CV comes from a run of the code in the linked repository, and each repository carries the command that reproduces it.</p>
+  <p class="screen-only"><a class="dl" href="cv.pdf">Download as PDF</a></p>
 </div>
-<p>Focus: Arabic natural language processing, retrieval and evaluation, applied machine learning.</p>
-
-<h2>Selected projects</h2>
-
-<div class="proj">
-  <div class="proj-head"><b>Arabic Document Assistant</b><a href="https://github.com/cleversami9-bit/arabic-document-assistant">github.com/cleversami9-bit/arabic-document-assistant</a></div>
-  <p>Question answering over Arabic documents that returns one sentence copied verbatim, with document, chunk and character span, so an answer cannot be invented. <span class="num">hit@1 0.944, MRR 0.972</span> on a 36-question gold set; FastAPI, Docker, CI, pytest.</p>
-</div>
-
-<div class="proj">
-  <div class="proj-head"><b>Arabic News Classifier</b><a href="https://github.com/cleversami9-bit/arabic-news-classifier">github.com/cleversami9-bit/arabic-news-classifier</a></div>
-  <p>Seven-way classification on the real SANAD corpus (141,807 articles). TF-IDF into a linear model, exported to run in the browser. <span class="num">94.68% accuracy</span> on 7,091 held-out articles.</p>
-</div>
-
-<div class="proj">
-  <div class="proj-head"><b>Handwritten Arabic-Indic Digit Recognition</b><a href="https://github.com/cleversami9-bit/arabic-ocr">github.com/cleversami9-bit/arabic-ocr</a></div>
-  <p>HOG features from scratch in numpy, three classifiers compared on the real MADBase set. <span class="num">98.94% accuracy</span> on 9,999 test images; the results page shows the model's mistakes beside its hits.</p>
-</div>
-
-<div class="proj">
-  <div class="proj-head"><b>Churn Baseline</b><a href="https://github.com/cleversami9-bit/churn-baseline">github.com/cleversami9-bit/churn-baseline</a></div>
-  <p>End-to-end churn service on IBM's public Telco data (7,043 customers): stratified cross-validation, decision threshold chosen on out-of-fold predictions only. <span class="num">ROC AUC 0.840</span> held out; FastAPI, Docker, model card.</p>
-</div>
-
-<div class="proj">
-  <div class="proj-head"><b>MovieLens Recommender</b><a href="https://github.com/cleversami9-bit/movielens-recommender">github.com/cleversami9-bit/movielens-recommender</a></div>
-  <p>Popularity, item-item collaborative filtering and SVD compared under one protocol (leave-last-10-out, full catalogue ranked). <span class="num">Recall@10 0.061</span>, 40% over the popularity baseline.</p>
-</div>
-
-<h2>Technical skills</h2>
-<dl class="skills">
-  <dt>Languages</dt><dd>Python, JavaScript, HTML, CSS, SQL</dd>
-  <dt>ML and NLP</dt><dd>scikit-learn, numpy, TF-IDF, BM25, HOG features, cross-validation, retrieval evaluation (MAP, MRR, nDCG)</dd>
-  <dt>Services</dt><dd>FastAPI, uvicorn, Docker, pytest, GitHub Actions, SQLite</dd>
-  <dt>Arabic</dt><dd>Normalisation, light stemming, tokenisation, RTL layout and bilingual interfaces</dd>
-</dl>
-
-<h2>Languages spoken</h2>
-<p>Arabic (native), English (professional working).</p>
-
-<p class="note">Every number on this CV comes from a run of the code in the linked repository, and each repository carries the command that reproduces it.</p>
 </body>
 </html>
