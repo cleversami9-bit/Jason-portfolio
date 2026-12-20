@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jason Sami — CV</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+  :root {
+    --ink: #16150f;
+    --ink-2: #3f3b33;
+    --muted: #6d675a;
+    --line: #d9d3c5;
+    --accent: #0e5a48;
+    --mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+  }
+  @page { size: A4; margin: 14mm 15mm; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0 auto;
+    max-width: 46rem;
+    padding: 2rem 1.5rem 3rem;
+    background: #fff;
+    color: var(--ink);
+    font-family: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+    font-size: 10.5pt;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  header { border-bottom: 2px solid var(--ink); padding-bottom: .7rem; margin-bottom: 1.1rem; }
+  h1 { margin: 0; font-size: 21pt; letter-spacing: -.02em; font-weight: 700; }
+  .role { margin: .15rem 0 0; font-size: 10.5pt; color: var(--ink-2); font-weight: 500; }
+  .contact { margin: .45rem 0 0; font-size: 9pt; color: var(--muted); display: flex; flex-wrap: wrap; gap: .2rem .9rem; }
+  h2 {
+    margin: 1.15rem 0 .45rem;
+    font-size: 8.5pt;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    color: var(--muted);
+    font-weight: 600;
+    border-bottom: 1px solid var(--line);
+    padding-bottom: .2rem;
+  }
+  p { margin: 0 0 .5rem; }
+  ul { margin: 0; padding-inline-start: 1.05rem; }
+  li { margin-bottom: .3rem; }
+  .edu-line { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+  .edu-line b { font-weight: 600; }
+  .edu-line span { color: var(--muted); font-size: 9pt; }
+  .proj { margin-bottom: .55rem; }
+  .proj-head { display: flex; align-items: baseline; gap: .5rem; flex-wrap: wrap; }
+  .proj-head b { font-weight: 600; }
+  .proj-head a { font-family: var(--mono); font-size: 8.6pt; }
+  .num { font-family: var(--mono); font-size: 8.6pt; color: var(--accent); }
+  .proj p { margin: .05rem 0 0; color: var(--ink-2); }
+  .skills { display: grid; grid-template-columns: 8.5rem 1fr; gap: .3rem .8rem; font-size: 9.5pt; }
+  .skills dt { color: var(--muted); font-weight: 500; }
+  .skills dd { margin: 0; }
+  .note { margin-top: 1rem; font-size: 8.6pt; color: var(--muted); border-top: 1px solid var(--line); padding-top: .5rem; }
+  .print-hint {
+    position: fixed; inset-inline-start: 1rem; bottom: 1rem;
+    background: var(--accent); color: #fff; font-size: 9pt;
+    padding: .5rem .8rem; border-radius: 999px;
+  }
+  @media print {
+    body { padding: 0; max-width: none; font-size: 10pt; }
+    .print-hint { display: none; }
+    a { color: var(--ink); }
+  }
+</style>
+</head>
+<body>
+<div class="print-hint">Print or save as PDF · Ctrl/Cmd + P</div>
+
+<header>
+  <h1>Jason Sami</h1>
+  <p class="role">AI undergraduate · Arabic-first NLP and retrieval · Python services</p>
+  <p class="contact">
+    <span>github.com/cleversami9-bit</span>
+    <span>linkedin.com/in/jason-sami-839452457</span>
+    <span>jason.sami.Tawfik@gmail.com</span>
+  </p>
+</header>
+
+<h2>Summary</h2>
+<p>Third-year Artificial Intelligence student at Aqaba University. I build systems that work on Arabic text first: retrieval with cited answers, text classification, and FastAPI services, each shipped with tests and with evaluation numbers taken from a real run of the code. Looking for a paid internship or junior role in machine learning or backend, remote or in Jordan.</p>
+
+<h2>Education</h2>
+<div class="edu-line">
+  <b>BSc Artificial Intelligence, Aqaba University</b>
+  <span>Third year, in progress</span>
+</div>
+<p>Focus: Arabic natural language processing, retrieval and evaluation, applied machine learning.</p>
+
+<h2>Selected projects</h2>
+
+<div class="proj">
+  <div class="proj-head"><b>Arabic Document Assistant</b><a href="https://github.com/cleversami9-bit/arabic-document-assistant">github.com/cleversami9-bit/arabic-document-assistant</a></div>
+  <p>Question answering over Arabic documents that returns one sentence copied verbatim, with document, chunk and character span, so an answer cannot be invented. <span class="num">hit@1 0.944, MRR 0.972</span> on a 36-question gold set; FastAPI, Docker, CI, pytest.</p>
+</div>
+
+<div class="proj">
+  <div class="proj-head"><b>Arabic News Classifier</b><a href="https://github.com/cleversami9-bit/arabic-news-classifier">github.com/cleversami9-bit/arabic-news-classifier</a></div>
+  <p>Seven-way classification on the real SANAD corpus (141,807 articles). TF-IDF into a linear model, exported to run in the browser. <span class="num">94.68% accuracy</span> on 7,091 held-out articles.</p>
+</div>
+
+<div class="proj">
+  <div class="proj-head"><b>Handwritten Arabic-Indic Digit Recognition</b><a href="https://github.com/cleversami9-bit/arabic-ocr">github.com/cleversami9-bit/arabic-ocr</a></div>
+  <p>HOG features from scratch in numpy, three classifiers compared on the real MADBase set. <span class="num">98.94% accuracy</span> on 9,999 test images; the results page shows the model's mistakes beside its hits.</p>
+</div>
+
+<div class="proj">
+  <div class="proj-head"><b>Churn Baseline</b><a href="https://github.com/cleversami9-bit/churn-baseline">github.com/cleversami9-bit/churn-baseline</a></div>
+  <p>End-to-end churn service on IBM's public Telco data (7,043 customers): stratified cross-validation, decision threshold chosen on out-of-fold predictions only. <span class="num">ROC AUC 0.840</span> held out; FastAPI, Docker, model card.</p>
+</div>
+
+<div class="proj">
+  <div class="proj-head"><b>MovieLens Recommender</b><a href="https://github.com/cleversami9-bit/movielens-recommender">github.com/cleversami9-bit/movielens-recommender</a></div>
+  <p>Popularity, item-item collaborative filtering and SVD compared under one protocol (leave-last-10-out, full catalogue ranked). <span class="num">Recall@10 0.061</span>, 40% over the popularity baseline.</p>
+</div>
+
+<h2>Technical skills</h2>
+<dl class="skills">
+  <dt>Languages</dt><dd>Python, JavaScript, HTML, CSS, SQL</dd>
+  <dt>ML and NLP</dt><dd>scikit-learn, numpy, TF-IDF, BM25, HOG features, cross-validation, retrieval evaluation (MAP, MRR, nDCG)</dd>
+  <dt>Services</dt><dd>FastAPI, uvicorn, Docker, pytest, GitHub Actions, SQLite</dd>
+  <dt>Arabic</dt><dd>Normalisation, light stemming, tokenisation, RTL layout and bilingual interfaces</dd>
+</dl>
+
+<h2>Languages spoken</h2>
+<p>Arabic (native), English (professional working).</p>
+
+<p class="note">Every number on this CV comes from a run of the code in the linked repository, and each repository carries the command that reproduces it.</p>
+</body>
+</html>
