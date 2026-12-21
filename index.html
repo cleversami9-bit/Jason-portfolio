@@ -1864,6 +1864,8 @@
               <span class="skill-tag">CSS3</span>
               <span class="skill-tag">JavaScript</span>
               <span class="skill-tag">TypeScript</span>
+              <span class="skill-tag">Mobile App Development</span>
+              <span class="skill-tag">Cross-Platform</span>
               <span class="skill-tag">Django</span>
               <span class="skill-tag">React Native / Flutter</span>
               <span class="skill-tag">App Store / Google Play</span>
@@ -2057,6 +2059,7 @@
         'projects.count': 'Showing {count} projects',
         'projects.countOne': 'Showing 1 project',
         'projects.viewCase': 'View case study',
+        'projects.live': 'Visit live site',
         'projects.visual': 'Visual reference',
         'skills.eyebrow': 'Toolkit',
         'skills.title': 'Technical & Creative Skills',
@@ -2135,6 +2138,7 @@
         'projects.count': 'عرض {count} مشاريع',
         'projects.countOne': 'عرض مشروع واحد',
         'projects.viewCase': 'عرض دراسة الحالة',
+        'projects.live': 'زيارة الموقع',
         'projects.visual': 'مرجع بصري',
         'skills.eyebrow': 'الأدوات',
         'skills.title': 'المهارات التقنية والإبداعية',
@@ -2328,6 +2332,23 @@
         stack: ['Illustrator', 'Photoshop', 'Figma', 'Blender 3D'],
         visual: { en: 'Brand grid paired with a studio-lit 3D render card', ar: 'شبكة هوية بصرية مع مشهد عرض 3D بإضاءة استوديو' },
         visualType: 'brand3d'
+      },
+      {
+        id: 11,
+        category: 'mobile',
+        categoryLabel: { en: 'Mobile Apps', ar: 'تطبيقات موبايل' },
+        title: {
+          en: 'Mostanadati — Government Services Mobile App',
+          ar: 'مستنداتي — تطبيق الخدمات الحكومية'
+        },
+        desc: {
+          en: 'Digital ID, a document wallet, government services, bill payment and e-signature in one Arabic-first app, with its landing page live and linked below.',
+          ar: 'هويتك الرقمية ومحفظة مستنداتك والخدمات الحكومية والفواتير والتوقيع الإلكتروني في تطبيق واحد، بواجهة عربية أولاً وصفحة تعريفية منشورة.'
+        },
+        stack: ['Mobile UI/UX', 'Cross-Platform', 'REST API', 'Arabic-first RTL'],
+        visual: { en: 'App landing page with the service list and document wallet', ar: 'صفحة التطبيق مع قائمة الخدمات ومحفظة المستندات' },
+        visualType: 'mobile-dual',
+        url: 'https://mostanadati.netlify.app'
       }
     ];
 
@@ -2713,10 +2734,10 @@
               <p class="project-desc">${esc(desc)}</p>
               <div class="project-stack">${tags}</div>
               <div class="project-footer">
-                <span class="project-link">
+                ${p.url ? `<a class="project-link" href="${esc(p.url)}" target="_blank" rel="noopener" onclick="event.stopPropagation()"><span>${esc(t('projects.live'))}</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>` : `<span class="project-link">
                   <span>${esc(t('projects.viewCase'))}</span>
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-                </span>
+                </span>`}
               </div>
             </div>
           </article>
