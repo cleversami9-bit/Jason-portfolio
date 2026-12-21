@@ -1542,6 +1542,45 @@
       *, *::before, *::after { animation: none !important; transition: none !important; }
       .reveal { opacity: 1; transform: none; }
     }
+  
+    /* ---------- Demo site links inside the Web Systems & Databases card ---------- */
+    .service-demos-label {
+      font-family: var(--font-sans);
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--primary);
+      margin-top: 22px;
+      margin-bottom: 12px;
+    }
+    html[dir="rtl"] .service-demos-label {
+      font-family: var(--font-ar);
+      letter-spacing: 0;
+    }
+    .service-demos {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 16px;
+    }
+    .service-demos a {
+      font-family: var(--font-sans);
+      font-size: 13px;
+      line-height: 20px;
+      color: var(--on-surface);
+      text-decoration: none;
+      border-bottom: 1px solid rgba(217,217,217,0.18);
+      padding-bottom: 1px;
+      transition: color var(--transition), border-color var(--transition);
+    }
+    .service-demos a:hover {
+      color: var(--primary);
+      border-color: var(--border-strong);
+    }
+    html[dir="rtl"] .service-demos a { font-family: var(--font-ar); }
   </style>
 </head>
 <body>
@@ -1714,6 +1753,19 @@
             </div>
             <h3 class="service-title" data-i18n="services.s2.title">Web Systems &amp; Databases</h3>
             <p class="service-desc" data-i18n="services.s2.desc">Full-stack websites, product catalogs, relational SQL database architecture, and scalable backends.</p>
+            <p class="service-demos-label" data-i18n="services.s2.demos">Live demo sites</p>
+            <ul class="service-demos">
+              <li><a href="https://aqaba-drive.netlify.app" target="_blank" rel="noopener">Aqaba Drive</a></li>
+              <li><a href="https://red-sea-catch.netlify.app" target="_blank" rel="noopener">Red Sea Catch</a></li>
+              <li><a href="https://salt-and-sand-coffee.netlify.app" target="_blank" rel="noopener">Salt &amp; Sand</a></li>
+              <li><a href="https://aqaba-smile-dental.netlify.app" target="_blank" rel="noopener">Aqaba Smile</a></li>
+              <li><a href="https://blue-horizon-divers.netlify.app" target="_blank" rel="noopener">Blue Horizon Divers</a></li>
+              <li><a href="https://clear-view-optics.netlify.app" target="_blank" rel="noopener">Clear View Optics</a></li>
+              <li><a href="https://lumen-beauty-studio.netlify.app" target="_blank" rel="noopener">Lumen Beauty Studio</a></li>
+              <li><a href="https://golden-triangle-travel.netlify.app" target="_blank" rel="noopener">Golden Triangle Travel</a></li>
+              <li><a href="https://levain-bakehouse.netlify.app" target="_blank" rel="noopener">Levain Bakehouse</a></li>
+              <li><a href="https://shagrathreads.netlify.app" target="_blank" rel="noopener">Shagra Threads</a></li>
+            </ul>
             <span class="service-line" aria-hidden="true"></span>
           </article>
 
@@ -1988,6 +2040,7 @@
         'services.s1.desc': 'Predictive models, NLP classification, price/trend analytics, data preprocessing, and integrating AI APIs into real products.',
         'services.s2.title': 'Web Systems & Databases',
         'services.s2.desc': 'Full-stack websites, product catalogs, relational SQL database architecture, and scalable backends.',
+        'services.s2.demos': 'Live demo sites',
         'services.s3.title': 'Mobile App Development (iOS & Android)',
         'services.s3.desc': 'Cross-platform mobile applications with smooth UI/UX, push notifications, API integration, and store-ready builds.',
         'services.s4.title': 'Automation, Graphic Design & 3D',
@@ -2065,6 +2118,7 @@
         'services.s1.desc': 'نماذج تنبؤية، تصنيف النصوص (NLP)، تحليلات الأسعار والاتجاهات، تجهيز البيانات، ودمج واجهات الذكاء الاصطناعي داخل منتجات حقيقية.',
         'services.s2.title': 'أنظمة الويب وقواعد البيانات',
         'services.s2.desc': 'مواقع متكاملة، كتالوجات منتجات، تصميم قواعد بيانات علائقية (SQL)، وبناء واجهات خلفية قابلة للتوسع.',
+        'services.s2.demos': 'مواقع تجريبية مباشرة',
         'services.s3.title': 'تطبيقات الموبايل (App Store & Google Play)',
         'services.s3.desc': 'تطبيقات موبايل متعددة المنصات بواجهة استخدام سلسة، إشعارات فورية، تكامل مع الـ API، ونسخ جاهزة للنشر على المتاجر.',
         'services.s4.title': 'الأتمتة والجرافيك ديزاين والـ 3D',
