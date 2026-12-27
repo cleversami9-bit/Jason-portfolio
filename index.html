@@ -1292,6 +1292,7 @@
       border-inline-end: 1px solid rgba(217,217,217,0.06);
     }
     .modal-visual svg { width: 100%; height: 100%; display: block; min-height: 420px; }
+    .modal-visual img { width: 100%; height: 100%; object-fit: cover; display: block; min-height: 420px; }
     .modal-content {
       padding: 36px;
       display: flex;
@@ -2288,6 +2289,7 @@
         'projects.viewCase': 'Project details',
         'projects.live': 'Visit live site',
         'projects.visual': 'Visual reference',
+        'projects.shot': 'Screenshot',
         'skills.eyebrow': 'Toolkit',
         'skills.title': 'Technical & Creative Skills',
         'skills.lead': 'Machine learning, product development, automation and visual design.',
@@ -2403,6 +2405,7 @@
         'projects.viewCase': 'تفاصيل المشروع',
         'projects.live': 'زيارة الموقع',
         'projects.visual': 'مرجع بصري',
+        'projects.shot': 'لقطة من المشروع',
         'skills.eyebrow': 'الأدوات',
         'skills.title': 'المهارات التقنية والإبداعية',
         'skills.lead': 'تعلم آلة، تطوير منتجات، أتمتة، وتصميم بصري.',
@@ -2473,6 +2476,7 @@
         stack: ['scikit-learn', 'TF-IDF', 'SANAD'],
         visual: { en: 'Retrieval and classification flow', ar: 'مسار استرجاع وتصنيف' },
         visualType: 'nlp',
+        image: 'assets/shots/2.jpg',
         repo: 'https://github.com/cleversami9-bit/arabic-news-classifier',
         url: 'https://cleversami9-bit.github.io/arabic-news-classifier/',
       },
@@ -2485,6 +2489,7 @@
         stack: ['Python', 'NumPy', 'Rendering'],
         visual: { en: '3D render frame', ar: 'مشهد ثلاثي الأبعاد' },
         visualType: 'brand3d',
+        image: 'assets/shots/29.jpg',
         repo: 'https://github.com/cleversami9-bit/3d-animation-40s',
         url: 'https://github.com/cleversami9-bit/3d-animation-40s/releases/download/v1/orbit.mp4',
       },
@@ -2497,6 +2502,7 @@
         stack: ['HTML', 'CSS', 'JavaScript'],
         visual: { en: 'Browser and phone mockup', ar: 'نموذج متصفح وهاتف' },
         visualType: 'web',
+        image: 'assets/shots/13.jpg',
         repo: 'https://github.com/cleversami9-bit/lamsa-satin-roses',
         url: 'https://cleversami9-bit.github.io/lamsa-satin-roses/',
       },
@@ -2509,6 +2515,7 @@
         stack: ['Python', 'scikit-learn', 'FastAPI'],
         visual: { en: 'Prediction curves', ar: 'منحنيات تنبؤ' },
         visualType: 'prediction',
+        image: 'assets/shots/4.jpg',
         repo: 'https://github.com/cleversami9-bit/churn-baseline',
         url: 'https://cleversami9-bit.github.io/churn-baseline/',
       },
@@ -2546,6 +2553,7 @@
         stack: ['Python', 'NumPy', 'HOG'],
         visual: { en: 'Prediction curves', ar: 'منحنيات تنبؤ' },
         visualType: 'prediction',
+        image: 'assets/shots/3.jpg',
         repo: 'https://github.com/cleversami9-bit/arabic-ocr',
         url: 'https://cleversami9-bit.github.io/arabic-ocr/',
       },
@@ -2558,6 +2566,7 @@
         stack: ['Python', 'SVD', 'Evaluation'],
         visual: { en: 'Metrics chart', ar: 'مخطط مقاييس' },
         visualType: 'chart',
+        image: 'assets/shots/5.jpg',
         repo: 'https://github.com/cleversami9-bit/movielens-recommender',
         url: 'https://cleversami9-bit.github.io/movielens-recommender/',
       },
@@ -2625,6 +2634,7 @@
         stack: ['Python', 'Time Series', 'Backtesting'],
         visual: { en: 'Metrics chart', ar: 'مخطط مقاييس' },
         visualType: 'chart',
+        image: 'assets/shots/11.jpg',
         repo: 'https://github.com/cleversami9-bit/forecast-hourly-temp',
         url: 'https://cleversami9-bit.github.io/forecast-hourly-temp/',
       },
@@ -2648,6 +2658,7 @@
         stack: ['JavaScript', 'RTL', 'CSS'],
         visual: { en: 'Browser and phone mockup', ar: 'نموذج متصفح وهاتف' },
         visualType: 'web',
+        image: 'assets/shots/14.jpg',
         repo: 'https://github.com/cleversami9-bit/hirfa-leather',
         url: 'https://cleversami9-bit.github.io/hirfa-leather/',
       },
@@ -2660,6 +2671,7 @@
         stack: ['Tailwind', 'HTML', 'Responsive'],
         visual: { en: 'Browser and phone mockup', ar: 'نموذج متصفح وهاتف' },
         visualType: 'web',
+        image: 'assets/shots/15.jpg',
         repo: 'https://github.com/cleversami9-bit/shagrathreads',
         url: 'https://cleversami9-bit.github.io/shagrathreads/',
       },
@@ -2672,6 +2684,7 @@
         stack: ['HTML', 'CSS', 'JavaScript'],
         visual: { en: 'Browser and phone mockup', ar: 'نموذج متصفح وهاتف' },
         visualType: 'web',
+        image: 'assets/shots/16.jpg',
         repo: 'https://github.com/cleversami9-bit/jason-sami',
         url: 'https://jason-sami.pages.dev/',
       },
@@ -2684,6 +2697,7 @@
         stack: ['HTML', 'RTL', 'CSS'],
         visual: { en: 'Browser and phone mockup', ar: 'نموذج متصفح وهاتف' },
         visualType: 'web',
+        image: 'assets/shots/17.jpg',
         repo: 'https://github.com/cleversami9-bit/Jason-portfolio-arabic',
         url: 'https://cleversami9-bit.github.io/Jason-portfolio-arabic/',
       },
@@ -2696,6 +2710,7 @@
         stack: ['HTML', 'CSS', 'Responsive'],
         visual: { en: 'Browser and phone mockup', ar: 'نموذج متصفح وهاتف' },
         visualType: 'web',
+        image: 'assets/shots/18.jpg',
         repo: 'https://github.com/cleversami9-bit/aqaba-smile-dental',
         url: 'https://aqaba-smile.pages.dev/',
       },
@@ -2708,6 +2723,7 @@
         stack: ['HTML', 'CSS', 'Responsive'],
         visual: { en: 'Browser and phone mockup', ar: 'نموذج متصفح وهاتف' },
         visualType: 'web',
+        image: 'assets/shots/19.jpg',
         repo: 'https://github.com/cleversami9-bit/blue-horizon-divers',
         url: 'https://blue-horizon-divers.pages.dev/',
       },
@@ -2720,6 +2736,7 @@
         stack: ['HTML', 'CSS', 'Responsive'],
         visual: { en: 'Browser and phone mockup', ar: 'نموذج متصفح وهاتف' },
         visualType: 'web',
+        image: 'assets/shots/20.jpg',
         repo: 'https://github.com/cleversami9-bit/clear-view-optics',
         url: 'https://clear-view-optics.pages.dev/',
       },
@@ -2732,6 +2749,7 @@
         stack: ['HTML', 'CSS', 'Responsive'],
         visual: { en: 'Browser and phone mockup', ar: 'نموذج متصفح وهاتف' },
         visualType: 'web',
+        image: 'assets/shots/21.jpg',
         repo: 'https://github.com/cleversami9-bit/golden-triangle-travel',
         url: 'https://golden-triangle-travel.pages.dev/',
       },
@@ -2744,6 +2762,7 @@
         stack: ['HTML', 'CSS', 'Responsive'],
         visual: { en: 'Browser and phone mockup', ar: 'نموذج متصفح وهاتف' },
         visualType: 'web',
+        image: 'assets/shots/22.jpg',
         repo: 'https://github.com/cleversami9-bit/levain-bakehouse',
         url: 'https://levain-bakehouse.pages.dev/',
       },
@@ -2756,6 +2775,7 @@
         stack: ['HTML', 'CSS', 'Responsive'],
         visual: { en: 'Browser and phone mockup', ar: 'نموذج متصفح وهاتف' },
         visualType: 'web',
+        image: 'assets/shots/23.jpg',
         repo: 'https://github.com/cleversami9-bit/lumen-beauty-studio',
         url: 'https://lumen-beauty.pages.dev/',
       },
@@ -2768,6 +2788,7 @@
         stack: ['HTML', 'CSS', 'Responsive'],
         visual: { en: 'Browser and phone mockup', ar: 'نموذج متصفح وهاتف' },
         visualType: 'web',
+        image: 'assets/shots/24.jpg',
         repo: 'https://github.com/cleversami9-bit/red-sea-catch',
         url: 'https://red-sea-catch.pages.dev/',
       },
@@ -2780,6 +2801,7 @@
         stack: ['HTML', 'CSS', 'Responsive'],
         visual: { en: 'Browser and phone mockup', ar: 'نموذج متصفح وهاتف' },
         visualType: 'web',
+        image: 'assets/shots/25.jpg',
         repo: 'https://github.com/cleversami9-bit/salt-and-sand-coffee',
         url: 'https://salt-and-sand-coffee.pages.dev/',
       },
@@ -2792,6 +2814,7 @@
         stack: ['HTML', 'CSS', 'Responsive'],
         visual: { en: 'Browser and phone mockup', ar: 'نموذج متصفح وهاتف' },
         visualType: 'web',
+        image: 'assets/shots/26.jpg',
         repo: 'https://github.com/cleversami9-bit/aqaba-drive',
         url: 'https://aqaba-drive.pages.dev/',
       },
@@ -2804,6 +2827,7 @@
         stack: ['Mobile UI/UX', 'Cross-Platform', 'RTL'],
         visual: { en: 'Two phone screens', ar: 'شاشتان لهاتف' },
         visualType: 'mobile-dual',
+        image: 'assets/shots/27.jpg',
         url: 'https://mostanadati.netlify.app',
       },
       {
@@ -3233,7 +3257,7 @@
         return `
           <article class="project-card reveal" data-category="${p.category}" data-id="${p.id}" tabindex="0" role="button" aria-label="${esc(title)}">
             <div class="project-visual">
-              <span class="project-visual-tag">${esc(t('projects.visual'))}</span>
+              <span class="project-visual-tag">${esc(p.image ? t('projects.shot') : t('projects.visual'))}</span>
               ${p.image ? `<img class="visual-img" src="${esc(p.image)}" alt="${esc(title)}" loading="lazy">` : projectVisual(p.visualType, cat)}
             </div>
             <div class="project-body">
@@ -3344,7 +3368,9 @@
       modalDesc.textContent = p.desc[currentLang];
       modalStack.innerHTML = p.stack.map(s => `<span class="tag">${esc(s)}</span>`).join('');
       modalNote.textContent = t('modal.visualNote').replace('{visual}', p.visual[currentLang]);
-      modalVisual.innerHTML = projectVisual(p.visualType, p.categoryLabel[currentLang]);
+      modalVisual.innerHTML = p.image
+        ? `<img src="${esc(p.image)}" alt="${esc(p.title[currentLang] || p.title.en)}">`
+        : projectVisual(p.visualType, p.categoryLabel[currentLang]);
       modal.classList.add('open');
       modal.setAttribute('aria-hidden', 'false');
       document.body.style.overflow = 'hidden';
