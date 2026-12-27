@@ -18,9 +18,327 @@
   <meta name="twitter:title" content="Jason Sami — AI, Web, Mobile &amp; 3D">
   <meta name="twitter:description" content="AI and machine learning, web systems, mobile apps, databases, automation, design and 3D. Built in Aqaba, Jordan.">
   <meta name="twitter:image" content="https://cleversami9-bit.github.io/Jason-portfolio/assets/og.jpg">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@200;400;500&family=Instrument+Serif:ital@0;1&family=IBM+Plex+Sans+Arabic:wght@200;400;500;600&family=Orbitron:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="preload" href="assets/fonts/geist-gyByhwUxId8gMEwcGFWNOITd.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/instrumentserif-jizBRFtNs2ka5fXjeivQ4LroWlx-6zUTjnTLgNs.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/orbitron-yMJRMIlzdpvBhQQL_Qq7dy1biN15.woff2" as="font" type="font/woff2" crossorigin>
+  <style>
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Geist';
+  font-style: normal;
+  font-weight: 200;
+  font-display: swap;
+  src: url(assets/fonts/geist-gyByhwUxId8gMEwRGFWNOITddY4.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Geist';
+  font-style: normal;
+  font-weight: 200;
+  font-display: swap;
+  src: url(assets/fonts/geist-gyByhwUxId8gMEwYGFWNOITddY4.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Geist';
+  font-style: normal;
+  font-weight: 200;
+  font-display: swap;
+  src: url(assets/fonts/geist-gyByhwUxId8gMEwTGFWNOITddY4.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Geist';
+  font-style: normal;
+  font-weight: 200;
+  font-display: swap;
+  src: url(assets/fonts/geist-gyByhwUxId8gMEwSGFWNOITddY4.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Geist';
+  font-style: normal;
+  font-weight: 200;
+  font-display: swap;
+  src: url(assets/fonts/geist-gyByhwUxId8gMEwcGFWNOITd.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Geist';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(assets/fonts/geist-gyByhwUxId8gMEwRGFWNOITddY4.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Geist';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(assets/fonts/geist-gyByhwUxId8gMEwYGFWNOITddY4.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Geist';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(assets/fonts/geist-gyByhwUxId8gMEwTGFWNOITddY4.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Geist';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(assets/fonts/geist-gyByhwUxId8gMEwSGFWNOITddY4.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Geist';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(assets/fonts/geist-gyByhwUxId8gMEwcGFWNOITd.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Geist';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(assets/fonts/geist-gyByhwUxId8gMEwRGFWNOITddY4.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Geist';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(assets/fonts/geist-gyByhwUxId8gMEwYGFWNOITddY4.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Geist';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(assets/fonts/geist-gyByhwUxId8gMEwTGFWNOITddY4.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Geist';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(assets/fonts/geist-gyByhwUxId8gMEwSGFWNOITddY4.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Geist';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(assets/fonts/geist-gyByhwUxId8gMEwcGFWNOITd.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* arabic */
+@font-face {
+  font-family: 'IBM Plex Sans Arabic';
+  font-style: normal;
+  font-weight: 200;
+  font-display: swap;
+  src: url(assets/fonts/ibmplexsansarabic-Qw3NZRtWPQCuHme67tEYUIx3Kh0PHR9N6YPy_eCRXMRrKATtYV0.woff2) format('woff2');
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'IBM Plex Sans Arabic';
+  font-style: normal;
+  font-weight: 200;
+  font-display: swap;
+  src: url(assets/fonts/ibmplexsansarabic-Qw3NZRtWPQCuHme67tEYUIx3Kh0PHR9N6YPy_eCZXMRrKATtYV0.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'IBM Plex Sans Arabic';
+  font-style: normal;
+  font-weight: 200;
+  font-display: swap;
+  src: url(assets/fonts/ibmplexsansarabic-Qw3NZRtWPQCuHme67tEYUIx3Kh0PHR9N6YPy_eCaXMRrKATtYV0.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'IBM Plex Sans Arabic';
+  font-style: normal;
+  font-weight: 200;
+  font-display: swap;
+  src: url(assets/fonts/ibmplexsansarabic-Qw3NZRtWPQCuHme67tEYUIx3Kh0PHR9N6YPy_eCUXMRrKATt.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* arabic */
+@font-face {
+  font-family: 'IBM Plex Sans Arabic';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(assets/fonts/ibmplexsansarabic-Qw3CZRtWPQCuHme67tEYUIx3Kh0PHR9N6Ys43PW5fslBEg0.woff2) format('woff2');
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'IBM Plex Sans Arabic';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(assets/fonts/ibmplexsansarabic-Qw3CZRtWPQCuHme67tEYUIx3Kh0PHR9N6Ysw3PW5fslBEg0.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'IBM Plex Sans Arabic';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(assets/fonts/ibmplexsansarabic-Qw3CZRtWPQCuHme67tEYUIx3Kh0PHR9N6Ysz3PW5fslBEg0.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'IBM Plex Sans Arabic';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(assets/fonts/ibmplexsansarabic-Qw3CZRtWPQCuHme67tEYUIx3Kh0PHR9N6Ys93PW5fslB.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* arabic */
+@font-face {
+  font-family: 'IBM Plex Sans Arabic';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(assets/fonts/ibmplexsansarabic-Qw3NZRtWPQCuHme67tEYUIx3Kh0PHR9N6YPO_-CRXMRrKATtYV0.woff2) format('woff2');
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'IBM Plex Sans Arabic';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(assets/fonts/ibmplexsansarabic-Qw3NZRtWPQCuHme67tEYUIx3Kh0PHR9N6YPO_-CZXMRrKATtYV0.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'IBM Plex Sans Arabic';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(assets/fonts/ibmplexsansarabic-Qw3NZRtWPQCuHme67tEYUIx3Kh0PHR9N6YPO_-CaXMRrKATtYV0.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'IBM Plex Sans Arabic';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(assets/fonts/ibmplexsansarabic-Qw3NZRtWPQCuHme67tEYUIx3Kh0PHR9N6YPO_-CUXMRrKATt.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* arabic */
+@font-face {
+  font-family: 'IBM Plex Sans Arabic';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(assets/fonts/ibmplexsansarabic-Qw3NZRtWPQCuHme67tEYUIx3Kh0PHR9N6YPi-OCRXMRrKATtYV0.woff2) format('woff2');
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'IBM Plex Sans Arabic';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(assets/fonts/ibmplexsansarabic-Qw3NZRtWPQCuHme67tEYUIx3Kh0PHR9N6YPi-OCZXMRrKATtYV0.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'IBM Plex Sans Arabic';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(assets/fonts/ibmplexsansarabic-Qw3NZRtWPQCuHme67tEYUIx3Kh0PHR9N6YPi-OCaXMRrKATtYV0.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'IBM Plex Sans Arabic';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(assets/fonts/ibmplexsansarabic-Qw3NZRtWPQCuHme67tEYUIx3Kh0PHR9N6YPi-OCUXMRrKATt.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Instrument Serif';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(assets/fonts/instrumentserif-jizBRFtNs2ka5fXjeivQ4LroWlx-6zsTjnTLgNuZ5w.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Instrument Serif';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(assets/fonts/instrumentserif-jizBRFtNs2ka5fXjeivQ4LroWlx-6zUTjnTLgNs.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin */
+@font-face {
+  font-family: 'Orbitron';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(assets/fonts/orbitron-yMJRMIlzdpvBhQQL_Qq7dy1biN15.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin */
+@font-face {
+  font-family: 'Orbitron';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(assets/fonts/orbitron-yMJRMIlzdpvBhQQL_Qq7dy1biN15.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+  </style>
   <style>
     /* ===========================
        DESIGN TOKENS (Almost Human)
@@ -2513,7 +2831,7 @@
         stack: ['scikit-learn', 'TF-IDF', 'SANAD'],
         visual: { en: 'Retrieval and classification flow', ar: 'مسار استرجاع وتصنيف' },
         visualType: 'nlp',
-        image: 'assets/shots/2.jpg',
+        image: 'assets/shots/2.webp',
         repo: 'https://github.com/cleversami9-bit/arabic-news-classifier',
         url: 'https://cleversami9-bit.github.io/arabic-news-classifier/',
       },
@@ -2526,7 +2844,7 @@
         stack: ['Python', 'NumPy', 'Rendering'],
         visual: { en: '3D render frame', ar: 'مشهد ثلاثي الأبعاد' },
         visualType: 'brand3d',
-        image: 'assets/shots/29.jpg',
+        image: 'assets/shots/29.webp',
         repo: 'https://github.com/cleversami9-bit/3d-animation-40s',
         url: 'https://github.com/cleversami9-bit/3d-animation-40s/releases/download/v1/orbit.mp4',
       },
@@ -2539,7 +2857,7 @@
         stack: ['HTML', 'CSS', 'JavaScript'],
         visual: { en: 'Browser and phone mockup', ar: 'نموذج متصفح وهاتف' },
         visualType: 'web',
-        image: 'assets/shots/13.jpg',
+        image: 'assets/shots/13.webp',
         repo: 'https://github.com/cleversami9-bit/lamsa-satin-roses',
         url: 'https://cleversami9-bit.github.io/lamsa-satin-roses/',
       },
@@ -2552,7 +2870,7 @@
         stack: ['Python', 'scikit-learn', 'FastAPI'],
         visual: { en: 'Prediction curves', ar: 'منحنيات تنبؤ' },
         visualType: 'prediction',
-        image: 'assets/shots/4.jpg',
+        image: 'assets/shots/4.webp',
         repo: 'https://github.com/cleversami9-bit/churn-baseline',
         url: 'https://cleversami9-bit.github.io/churn-baseline/',
       },
@@ -2563,7 +2881,7 @@
         title: { en: 'Zayn Android Photo Editor', ar: 'زين — محرّر صور للأندرويد' },
         desc: { en: 'A native Android photo editor in Java, with MediaPipe bundled: real face and body reshaping, not a filter pack.', ar: 'محرّر صور أندرويد أصلي بجافا ومعه MediaPipe: تعديل حقيقي لملامح الوجه والجسم، لا مجرد حزمة فلاتر.' },
         features: { en: '14 looks · 478-point face mesh · body mask · crop · undo · share', ar: '١٤ ستايل · شبكة وجه ٤٧٨ نقطة · تقسيم جسم · قص · تراجع · مشاركة' },
-        image: 'assets/zayn.jpg',
+        image: 'assets/zayn.webp',
         stack: ['Java', 'Android SDK', 'MediaPipe'],
         visual: { en: 'Two phone screens', ar: 'شاشتان لهاتف' },
         visualType: 'mobile-dual',
@@ -2591,7 +2909,7 @@
         stack: ['Python', 'NumPy', 'HOG'],
         visual: { en: 'Prediction curves', ar: 'منحنيات تنبؤ' },
         visualType: 'prediction',
-        image: 'assets/shots/3.jpg',
+        image: 'assets/shots/3.webp',
         repo: 'https://github.com/cleversami9-bit/arabic-ocr',
         url: 'https://cleversami9-bit.github.io/arabic-ocr/',
       },
@@ -2604,7 +2922,7 @@
         stack: ['Python', 'SVD', 'Evaluation'],
         visual: { en: 'Metrics chart', ar: 'مخطط مقاييس' },
         visualType: 'chart',
-        image: 'assets/shots/5.jpg',
+        image: 'assets/shots/5.webp',
         repo: 'https://github.com/cleversami9-bit/movielens-recommender',
         url: 'https://cleversami9-bit.github.io/movielens-recommender/',
       },
@@ -2653,7 +2971,7 @@
         stack: ['scikit-learn', 'TF-IDF', 'NLP'],
         visual: { en: 'Screenshot of the results page', ar: 'لقطة من صفحة النتائج' },
         visualType: 'nlp',
-        image: 'assets/shots/9.jpg',
+        image: 'assets/shots/9.webp',
         repo: 'https://github.com/cleversami9-bit/arabic-ticket-classifier',
         url: 'https://cleversami9-bit.github.io/arabic-ticket-classifier/',
       },
@@ -2678,7 +2996,7 @@
         stack: ['Python', 'Time Series', 'Backtesting'],
         visual: { en: 'Metrics chart', ar: 'مخطط مقاييس' },
         visualType: 'chart',
-        image: 'assets/shots/11.jpg',
+        image: 'assets/shots/11.webp',
         repo: 'https://github.com/cleversami9-bit/forecast-hourly-temp',
         url: 'https://cleversami9-bit.github.io/forecast-hourly-temp/',
       },
@@ -2703,7 +3021,7 @@
         stack: ['JavaScript', 'RTL', 'CSS'],
         visual: { en: 'Browser and phone mockup', ar: 'نموذج متصفح وهاتف' },
         visualType: 'web',
-        image: 'assets/shots/14.jpg',
+        image: 'assets/shots/14.webp',
         repo: 'https://github.com/cleversami9-bit/hirfa-leather',
         url: 'https://cleversami9-bit.github.io/hirfa-leather/',
       },
@@ -2716,7 +3034,7 @@
         stack: ['Tailwind', 'HTML', 'Responsive'],
         visual: { en: 'Browser and phone mockup', ar: 'نموذج متصفح وهاتف' },
         visualType: 'web',
-        image: 'assets/shots/15.jpg',
+        image: 'assets/shots/15.webp',
         repo: 'https://github.com/cleversami9-bit/shagrathreads',
         url: 'https://cleversami9-bit.github.io/shagrathreads/',
       },
@@ -2729,7 +3047,7 @@
         stack: ['HTML', 'CSS', 'JavaScript'],
         visual: { en: 'Browser and phone mockup', ar: 'نموذج متصفح وهاتف' },
         visualType: 'web',
-        image: 'assets/shots/16.jpg',
+        image: 'assets/shots/16.webp',
         repo: 'https://github.com/cleversami9-bit/jason-sami',
         url: 'https://jason-sami.pages.dev/',
       },
@@ -2742,7 +3060,7 @@
         stack: ['HTML', 'RTL', 'CSS'],
         visual: { en: 'Browser and phone mockup', ar: 'نموذج متصفح وهاتف' },
         visualType: 'web',
-        image: 'assets/shots/17.jpg',
+        image: 'assets/shots/17.webp',
         repo: 'https://github.com/cleversami9-bit/Jason-portfolio-arabic',
         url: 'https://cleversami9-bit.github.io/Jason-portfolio-arabic/',
       },
@@ -2755,7 +3073,7 @@
         stack: ['HTML', 'CSS', 'Responsive'],
         visual: { en: 'Browser and phone mockup', ar: 'نموذج متصفح وهاتف' },
         visualType: 'web',
-        image: 'assets/shots/18.jpg',
+        image: 'assets/shots/18.webp',
         repo: 'https://github.com/cleversami9-bit/aqaba-smile-dental',
         url: 'https://aqaba-smile.pages.dev/',
       },
@@ -2768,7 +3086,7 @@
         stack: ['HTML', 'CSS', 'Responsive'],
         visual: { en: 'Browser and phone mockup', ar: 'نموذج متصفح وهاتف' },
         visualType: 'web',
-        image: 'assets/shots/19.jpg',
+        image: 'assets/shots/19.webp',
         repo: 'https://github.com/cleversami9-bit/blue-horizon-divers',
         url: 'https://blue-horizon-divers.pages.dev/',
       },
@@ -2781,7 +3099,7 @@
         stack: ['HTML', 'CSS', 'Responsive'],
         visual: { en: 'Browser and phone mockup', ar: 'نموذج متصفح وهاتف' },
         visualType: 'web',
-        image: 'assets/shots/20.jpg',
+        image: 'assets/shots/20.webp',
         repo: 'https://github.com/cleversami9-bit/clear-view-optics',
         url: 'https://clear-view-optics.pages.dev/',
       },
@@ -2794,7 +3112,7 @@
         stack: ['HTML', 'CSS', 'Responsive'],
         visual: { en: 'Browser and phone mockup', ar: 'نموذج متصفح وهاتف' },
         visualType: 'web',
-        image: 'assets/shots/21.jpg',
+        image: 'assets/shots/21.webp',
         repo: 'https://github.com/cleversami9-bit/golden-triangle-travel',
         url: 'https://golden-triangle-travel.pages.dev/',
       },
@@ -2807,7 +3125,7 @@
         stack: ['HTML', 'CSS', 'Responsive'],
         visual: { en: 'Browser and phone mockup', ar: 'نموذج متصفح وهاتف' },
         visualType: 'web',
-        image: 'assets/shots/22.jpg',
+        image: 'assets/shots/22.webp',
         repo: 'https://github.com/cleversami9-bit/levain-bakehouse',
         url: 'https://levain-bakehouse.pages.dev/',
       },
@@ -2820,7 +3138,7 @@
         stack: ['HTML', 'CSS', 'Responsive'],
         visual: { en: 'Browser and phone mockup', ar: 'نموذج متصفح وهاتف' },
         visualType: 'web',
-        image: 'assets/shots/23.jpg',
+        image: 'assets/shots/23.webp',
         repo: 'https://github.com/cleversami9-bit/lumen-beauty-studio',
         url: 'https://lumen-beauty.pages.dev/',
       },
@@ -2833,7 +3151,7 @@
         stack: ['HTML', 'CSS', 'Responsive'],
         visual: { en: 'Browser and phone mockup', ar: 'نموذج متصفح وهاتف' },
         visualType: 'web',
-        image: 'assets/shots/24.jpg',
+        image: 'assets/shots/24.webp',
         repo: 'https://github.com/cleversami9-bit/red-sea-catch',
         url: 'https://red-sea-catch.pages.dev/',
       },
@@ -2846,7 +3164,7 @@
         stack: ['HTML', 'CSS', 'Responsive'],
         visual: { en: 'Browser and phone mockup', ar: 'نموذج متصفح وهاتف' },
         visualType: 'web',
-        image: 'assets/shots/25.jpg',
+        image: 'assets/shots/25.webp',
         repo: 'https://github.com/cleversami9-bit/salt-and-sand-coffee',
         url: 'https://salt-and-sand-coffee.pages.dev/',
       },
@@ -2859,7 +3177,7 @@
         stack: ['HTML', 'CSS', 'Responsive'],
         visual: { en: 'Browser and phone mockup', ar: 'نموذج متصفح وهاتف' },
         visualType: 'web',
-        image: 'assets/shots/26.jpg',
+        image: 'assets/shots/26.webp',
         repo: 'https://github.com/cleversami9-bit/aqaba-drive',
         url: 'https://aqaba-drive.pages.dev/',
       },
@@ -2872,7 +3190,7 @@
         stack: ['Mobile UI/UX', 'Cross-Platform', 'RTL'],
         visual: { en: 'Two phone screens', ar: 'شاشتان لهاتف' },
         visualType: 'mobile-dual',
-        image: 'assets/shots/27.jpg',
+        image: 'assets/shots/27.webp',
         url: 'https://mostanadati.netlify.app',
       },
       {
@@ -2908,7 +3226,7 @@
         stack: ['Python', 'SQLite', 'pandas'],
         visual: { en: 'Screenshot of the generated report', ar: 'لقطة من صفحة التقرير' },
         visualType: 'automation',
-        image: 'assets/shots/31.jpg',
+        image: 'assets/shots/31.webp',
         repo: 'https://github.com/cleversami9-bit/csv-etl-report',
         url: 'https://cleversami9-bit.github.io/csv-etl-report/',
       },
