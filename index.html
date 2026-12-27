@@ -1907,6 +1907,31 @@
       .lang-btn { min-width: 46px; padding: 0 10px; }
       .email-row { flex-direction: column; align-items: flex-start; }
     }
+    /* Narrow phones: the header row is wider than the bar below 400px in Arabic and below 356px in
+       English, which pushed the menu button past the edge (entirely off screen at 320 in Arabic).
+       Spacing and brand size only; nothing else moves. */
+    @media (max-width: 399px) {
+      html[dir="rtl"] .nav { gap: 12px; }
+      html[dir="rtl"] .brand { gap: 6px; }
+      html[dir="rtl"] .brand-mark { font-size: 20px; }
+      html[dir="rtl"] .lang-btn { min-width: 40px; }
+      html[dir="rtl"] .lang-toggle { padding: 5px; gap: 2px; }
+      html[dir="rtl"] .nav-actions { gap: 10px; }
+      html[dir="rtl"] .menu-toggle { margin-inline-start: 0; }
+    }
+    @media (max-width: 340px) {
+      html[dir="rtl"] .nav { gap: 8px; }
+      html[dir="rtl"] .brand-mark { font-size: 18px; }
+      html[dir="rtl"] .lang-btn { min-width: 38px; }
+      html[dir="rtl"] .menu-toggle { width: 44px; height: 44px; }
+    }
+    /* English, same break: below 356px the row overflows by up to 36px at 320. */
+    @media (max-width: 359px) {
+      html[dir="ltr"] .nav { gap: 8px; }
+      html[dir="ltr"] .brand-mark { font-size: 18px; }
+      html[dir="ltr"] .lang-btn { min-width: 38px; }
+      html[dir="ltr"] .menu-toggle { width: 44px; height: 44px; }
+    }
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
       *, *::before, *::after { animation: none !important; transition: none !important; }
