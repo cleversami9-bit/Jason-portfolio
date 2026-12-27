@@ -3302,6 +3302,7 @@
       projectsToggle.addEventListener('click', () => {
         projectsExpanded = !projectsExpanded;
         applyProjectsLimit();
+        updateProjectsCount();
         if (!projectsExpanded) {
           document.getElementById('projects').scrollIntoView({ behavior: 'smooth', block: 'start' });
         }
