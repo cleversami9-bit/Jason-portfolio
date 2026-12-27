@@ -7,7 +7,7 @@
 <meta name="description" content="Jason Sami — Artificial Intelligence student at Aqaba University of Technology. Arabic NLP, retrieval and Python services.">
 <style>
   :root { --ink:#16150f; --body:#26241d; --muted:#6d675a; --line:#d9d3c5; --accent:#0e5a48; }
-  @page { size: A4; margin: 11mm 15mm 9mm 15mm; }
+  @page { size: A4; margin: 10mm 15mm 7mm 15mm; }
   * { box-sizing: border-box; }
   html, body { margin:0; padding:0; }
   body {
@@ -24,22 +24,22 @@
   .links-line { margin:1.6pt 0 0; font-size:9pt; }
   .links-line .sep { color:var(--muted); }
   h2 {
-    margin: 9.2pt 0 3.2pt; padding-bottom: 1.6pt; font-size: 9pt; font-weight:700;
+    margin: 5pt 0 2.4pt; padding-bottom: 1pt; font-size: 9pt; font-weight:700;
     letter-spacing:.13em; text-transform:uppercase; color:var(--accent);
     border-bottom: .6pt solid #bfb9a8;
   }
   p { margin:0; }
-  .proj { margin-top: 4.6pt; }
+  .proj { margin-top: 2.6pt; }
   .proj:first-of-type { margin-top: 1pt; }
   .ph { font-size: 9.8pt; color:var(--ink); }
   .ph b { font-weight:700; }
   .dot { color:var(--muted); font-size:8.6pt; margin:0 4pt; }
   .slug { font-size:8.6pt; }
-  .pd { margin-top: 1pt; font-size:9.4pt; }
-  .sk { margin-top: 2pt; font-size:9.4pt; }
+  .pd { margin-top: .4pt; line-height:1.24; font-size:9.4pt; }
+  .sk { margin-top: .8pt; font-size:9.4pt; }
   .sk:first-of-type { margin-top: 1pt; }
   .sk b { color:var(--ink); font-weight:700; }
-  .cert { display:flex; justify-content:space-between; gap:10pt; margin-top:1.8pt; font-size:9.2pt; }
+  .cert { display:flex; justify-content:space-between; gap:10pt; margin-top:.6pt; font-size:9.2pt; }
   .cert:first-of-type { margin-top:1pt; }
   .cert b { color:var(--ink); font-weight:700; }
   .cert .cred { color:var(--muted); font-size:8.6pt; }
@@ -52,7 +52,7 @@
   .linkrows { margin-top:1pt; font-size:9pt; }
   .linkrows p + p { margin-top:1.6pt; }
   .linkrows .sep { color:var(--muted); }
-  .note { margin-top:6pt; padding-top:4pt; border-top:.5pt solid var(--line); color:var(--muted); font-size:8.5pt; }
+  .note { margin-top:3pt; padding-top:3pt; border-top:.5pt solid var(--line); color:var(--muted); font-size:8.5pt; }
   .dl { display:inline-block; margin-top:10pt; font-size:9pt; border:1px solid var(--accent); padding:4pt 8pt; border-radius:3pt; }
   @media print { .screen-only { display:none !important; } .sheet { padding:0; max-width:none; } }
   @media screen { body { background:#f4f2ec; } .sheet { background:#fff; padding:10mm 12mm 8mm; margin:16pt auto; box-shadow:0 1pt 14pt rgba(0,0,0,.10); } }
@@ -100,6 +100,10 @@
         <p class="pd">BM25 written from the formula in plain Python: JSONL index, Arabic normalisation, search CLI, 13 tests, no dependencies.</p>
       </div>
       <div class="proj">
+        <p class="ph"><b>CSV to SQLite ETL Report</b><span class="dot">·</span><a class="slug" href="https://github.com/cleversami9-bit/csv-etl-report">github.com/cleversami9-bit/csv-etl-report</a></p>
+        <p class="pd">Built an end-to-end orders warehouse over 1.07M real transaction lines in Python and SQLite, with 18 declarative cleaning rules, a quarantine table and five reconciliation checks that fail the build.</p>
+      </div>
+      <div class="proj">
         <p class="ph"><b>Ticket Classifier API</b><span class="dot">·</span><a class="slug" href="https://github.com/cleversami9-bit/ticket-classifier-api">github.com/cleversami9-bit/ticket-classifier-api</a></p>
         <p class="pd">The Arabic ticket classifier over HTTP, model loaded once at startup: 422 on bad input, 503 when the model is missing, 4 tests.</p>
       </div>
@@ -124,11 +128,6 @@
       <p class="cert"><span><b>Introduction to Generative AI</b> · Google Cloud</span></p>
       <p class="cert"><span><b>Graphic Design coursework</b></span></p>
 
-  <h2>Links</h2>
-  <div class="linkrows">
-    <p><a href="https://github.com/cleversami9-bit">GitHub: github.com/cleversami9-bit</a><span class="sep"> · </span><a href="https://cleversami9-bit.github.io/Jason-portfolio/">Portfolio: cleversami9-bit.github.io/Jason-portfolio</a><span class="sep"> · </span><a href="https://jason-studio.pages.dev">Studio: jason-studio.pages.dev</a></p>
-    <p><a href="https://www.linkedin.com/in/jason-sami">LinkedIn: linkedin.com/in/jason-sami</a><span class="sep"> · </span><a href="mailto:jason.sami.tawfik@gmail.com">jason.sami.tawfik@gmail.com</a></p>
-  </div>
   <p class="note">Every number on this CV comes from a run of the code in the linked repository, and each repository carries the command that reproduces it.</p>
   <p class="screen-only"><a class="dl" href="cv.pdf">Download as PDF</a></p>
 </div>
