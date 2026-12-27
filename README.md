@@ -1,7 +1,7 @@
 # Jason Sami — portfolio
 
-One page, no framework, no build step. Arabic first (RTL) with an English toggle that the
-browser remembers. Deployed on GitHub Pages at
+One page, no framework, no build step. English and Arabic, one toggle apart: the page opens in
+English and remembers the language a visitor picks. Deployed on GitHub Pages at
 <https://cleversami9-bit.github.io/Jason-portfolio/>.
 
 ## Files
