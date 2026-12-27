@@ -3955,6 +3955,14 @@
         menuToggle.setAttribute('aria-expanded', 'false');
       });
     });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && navLinks.classList.contains('open')) {
+        navLinks.classList.remove('open');
+        menuToggle.classList.remove('open');
+        menuToggle.setAttribute('aria-expanded', 'false');
+        menuToggle.focus();
+      }
+    });
 
     /* ===========================
        SCROLL REVEAL
