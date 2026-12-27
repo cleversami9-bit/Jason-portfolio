@@ -774,6 +774,23 @@
       transition: transform 500ms ease;
     }
     .project-card:hover .project-visual svg.visual-svg { transform: scale(1.02); }
+    .project-visual img.visual-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 500ms ease;
+    }
+    .project-card:hover .project-visual img.visual-img { transform: scale(1.02); }
+    .project-features {
+      margin-top: 10px;
+      font-family: var(--font-sans);
+      font-size: 12px;
+      line-height: 18px;
+      letter-spacing: 0.03em;
+      color: var(--primary);
+    }
+    html[dir="rtl"] .project-features { font-family: var(--font-ar); letter-spacing: 0; }
     .project-visual-tag {
       position: absolute;
       top: 16px;
@@ -1581,6 +1598,28 @@
       border-color: var(--border-strong);
     }
     html[dir="rtl"] .service-demos a { font-family: var(--font-ar); }
+
+    /* Five links show, the rest sit behind a toggle */
+    .service-demos li.is-extra { display: none; }
+    .service-demos.is-open li.is-extra { display: block; }
+    .service-demos-toggle {
+      margin-top: 10px;
+      padding: 0 0 1px;
+      border: 0;
+      border-bottom: 1px solid rgba(217,217,217,0.18);
+      background: none;
+      font-family: var(--font-sans);
+      font-size: 13px;
+      line-height: 20px;
+      color: var(--on-surface);
+      cursor: pointer;
+      transition: color var(--transition), border-color var(--transition);
+    }
+    .service-demos-toggle:hover {
+      color: var(--primary);
+      border-color: var(--border-strong);
+    }
+    html[dir="rtl"] .service-demos-toggle { font-family: var(--font-ar); }
   </style>
 </head>
 <body>
@@ -1672,7 +1711,7 @@
     <div class="about-strip" id="about">
       <div class="container about-grid">
         <div class="about-item reveal">
-          <p class="about-value">33</p>
+          <p class="about-value">34</p>
           <p class="about-label" data-i18n="about.stat1">Projects across 5 areas</p>
         </div>
         <div class="about-item reveal">
@@ -1745,6 +1784,17 @@
             </div>
             <h3 class="service-title" data-i18n="services.s1.title">AI &amp; Machine Learning</h3>
             <p class="service-desc" data-i18n="services.s1.desc">Predictive models, NLP classification, price and trend analysis, data prep, and AI APIs in real products.</p>
+            <p class="service-demos-label" data-i18n="services.s1.projects">Selected projects</p>
+            <ul class="service-demos">
+              <li><a href="https://github.com/cleversami9-bit/arabic-document-assistant" target="_blank" rel="noopener">Document Assistant</a></li>
+              <li><a href="https://cleversami9-bit.github.io/arabic-news-classifier/" target="_blank" rel="noopener">News Classifier</a></li>
+              <li><a href="https://cleversami9-bit.github.io/arabic-ocr/" target="_blank" rel="noopener">Digit Recognition</a></li>
+              <li><a href="https://cleversami9-bit.github.io/churn-baseline/" target="_blank" rel="noopener">Churn Service</a></li>
+              <li><a href="https://cleversami9-bit.github.io/movielens-recommender/" target="_blank" rel="noopener">Recommender</a></li>
+              <li><a href="https://github.com/cleversami9-bit/arabic-sentiment-api" target="_blank" rel="noopener">Sentiment API</a></li>
+              <li><a href="https://github.com/cleversami9-bit/arabic-bm25-search" target="_blank" rel="noopener">BM25 Search</a></li>
+              <li><a href="https://github.com/cleversami9-bit/ir-eval-harness" target="_blank" rel="noopener">Eval Harness</a></li>
+            </ul>
             <span class="service-line" aria-hidden="true"></span>
           </article>
 
@@ -1782,6 +1832,10 @@
             </div>
             <h3 class="service-title" data-i18n="services.s3.title">Mobile App Development (iOS &amp; Android)</h3>
             <p class="service-desc" data-i18n="services.s3.desc">Cross-platform apps with clean UI, push notifications, API integration and store-ready builds.</p>
+            <p class="service-demos-label" data-i18n="services.s3.apps">Apps built</p>
+            <ul class="service-demos">
+              <li><a href="https://github.com/cleversami9-bit/zayn/releases/download/v1.2/Zayn-1.2.apk" target="_blank" rel="noopener">Zayn &mdash; Android APK</a></li>
+            </ul>
             <span class="service-line" aria-hidden="true"></span>
           </article>
 
@@ -1794,6 +1848,13 @@
             </div>
             <h3 class="service-title" data-i18n="services.s4.title">Automation, Graphic Design &amp; 3D</h3>
             <p class="service-desc" data-i18n="services.s4.desc">Workflow automation (Python, Docker, n8n), brand identity, social graphics and 3D product renders.</p>
+            <p class="service-demos-label" data-i18n="services.s4.projects">Selected projects</p>
+            <ul class="service-demos">
+              <li><a href="https://github.com/cleversami9-bit/3d-animation-40s/releases/download/v1/orbit.mp4" target="_blank" rel="noopener">ORBIT 3D film</a></li>
+              <li><a href="https://github.com/cleversami9-bit/python-ray-tracer" target="_blank" rel="noopener">Ray Tracer</a></li>
+              <li><a href="https://github.com/cleversami9-bit/ticket-classifier-api" target="_blank" rel="noopener">Ticket Classifier API</a></li>
+              <li><a href="https://github.com/cleversami9-bit/csv-etl-report" target="_blank" rel="noopener">CSV to SQLite</a></li>
+            </ul>
             <span class="service-line" aria-hidden="true"></span>
           </article>
         </div>
@@ -2170,6 +2231,12 @@
         'services.s2.title': 'Web Systems & Databases',
         'services.s2.desc': 'Full-stack websites, product catalogs, SQL database design and scalable backends.',
         'services.s2.demos': 'Live demo sites',
+        'services.s1.projects': 'Selected projects',
+        'services.s3.apps': 'Apps built',
+        'services.s4.projects': 'Selected projects',
+        'projects.apk': 'Download APK',
+        'services.showAll': 'Show all',
+        'services.showLess': 'Show less',
         'services.s3.title': 'Mobile App Development (iOS & Android)',
         'services.s3.desc': 'Cross-platform apps with clean UI, push notifications, API integration and store-ready builds.',
         'services.s4.title': 'Automation, Graphic Design & 3D',
@@ -2277,6 +2344,12 @@
         'services.s2.title': 'أنظمة الويب وقواعد البيانات',
         'services.s2.desc': 'مواقع متكاملة، كتالوجات منتجات، تصميم قواعد بيانات SQL، وواجهات خلفية قابلة للتوسع.',
         'services.s2.demos': 'مواقع تجريبية مباشرة',
+        'services.s1.projects': 'مشاريع مختارة',
+        'services.s3.apps': 'تطبيقات مبنية',
+        'services.s4.projects': 'مشاريع مختارة',
+        'projects.apk': 'تحميل الـAPK',
+        'services.showAll': 'اعرض الكل',
+        'services.showLess': 'اعرض أقل',
         'services.s3.title': 'تطبيقات الموبايل (App Store & Google Play)',
         'services.s3.desc': 'تطبيقات موبايل متعددة المنصات بواجهة سلسة، إشعارات فورية، تكامل API، ونسخ جاهزة للمتاجر.',
         'services.s4.title': 'الأتمتة والجرافيك ديزاين والـ 3D',
@@ -2738,6 +2811,20 @@
         visual: { en: 'Retrieval and classification flow', ar: 'مسار استرجاع وتصنيف' },
         visualType: 'nlp',
         repo: 'https://github.com/cleversami9-bit/arabic-light-stemmer',
+      },
+      {
+        id: 34,
+        category: 'mobile',
+        categoryLabel: { en: 'Mobile Apps', ar: 'تطبيقات موبايل' },
+        title: { en: 'Zayn Android Photo Editor', ar: 'زين — محرّر صور للأندرويد' },
+        desc: { en: 'A native Android photo editor in Java, with MediaPipe bundled: real face and body reshaping, not a filter pack.', ar: 'محرّر صور أندرويد أصلي بجافا ومعه MediaPipe: تعديل حقيقي لملامح الوجه والجسم، مش باقة فلاتر.' },
+        features: { en: '14 looks · 478-point face mesh · body mask · crop · undo · share', ar: '١٤ ستايل · شبكة وجه ٤٧٨ نقطة · تقسيم جسم · قص · تراجع · مشاركة' },
+        image: 'assets/zayn.jpg',
+        stack: ['Java', 'Android SDK', 'MediaPipe'],
+        visual: { en: 'Two phone screens', ar: 'شاشتان لهاتف' },
+        visualType: 'mobile-dual',
+        repo: 'https://github.com/cleversami9-bit/zayn',
+        apk: 'https://github.com/cleversami9-bit/zayn/releases/download/v1.2/Zayn-1.2.apk',
       }
     ];
 
@@ -3112,7 +3199,7 @@
           <article class="project-card reveal" data-category="${p.category}" data-id="${p.id}" tabindex="0" role="button" aria-label="${esc(title)}">
             <div class="project-visual">
               <span class="project-visual-tag">${esc(t('projects.visual'))}</span>
-              ${projectVisual(p.visualType, cat)}
+              ${p.image ? `<img class="visual-img" src="${esc(p.image)}" alt="${esc(title)}" loading="lazy">` : projectVisual(p.visualType, cat)}
             </div>
             <div class="project-body">
               <div class="project-meta">
@@ -3121,12 +3208,14 @@
               </div>
               <h3 class="project-title">${esc(title)}</h3>
               <p class="project-desc">${esc(desc)}</p>
+              ${p.features ? `<p class="project-features">${esc(p.features[currentLang] || p.features.en)}</p>` : ''}
               <div class="project-stack">${tags}</div>
               <div class="project-footer">
                 ${(p.url || p.repo) ? `<a class="project-link" href="${esc(p.url || p.repo)}" target="_blank" rel="noopener" onclick="event.stopPropagation()"><span>${esc(t(p.url ? 'projects.live' : 'projects.repo'))}</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>` : `<span class="project-link">
                   <span>${esc(t('projects.viewCase'))}</span>
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
                 </span>`}
+                ${p.apk ? `<a class="project-link" href="${esc(p.apk)}" target="_blank" rel="noopener" onclick="event.stopPropagation()"><span>${esc(t('projects.apk'))}</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 4v10m0 0 4-4m-4 4-4-4M5 18h14"/></svg></a>` : ''}
               </div>
             </div>
           </article>
@@ -3228,6 +3317,9 @@
         const value = t(key);
         if (value !== undefined) el.textContent = value;
       });
+
+      // Keep the service card list toggles in the current language
+      refreshServiceListToggles();
 
       // Update page title & meta
       document.title = currentLang === 'ar'
@@ -3572,6 +3664,56 @@
       }, { threshold: 0.25 });
       io.observe(terminalWindow);
     }
+
+    /* ===========================
+       SERVICE CARD LISTS
+       Five links, then "show all" / "show less"
+       =========================== */
+    const SERVICE_LIST_LIMIT = 5;
+    const serviceListToggles = [];
+
+    function refreshServiceListToggles() {
+      serviceListToggles.forEach(item => {
+        const open = item.list.classList.contains('is-open');
+        const textEl = item.btn.querySelector('.service-demos-toggle-text');
+        const countEl = item.btn.querySelector('.service-demos-toggle-count');
+        if (textEl) textEl.textContent = open ? t('services.showLess') : t('services.showAll');
+        if (countEl) countEl.textContent = open ? '' : '(' + item.total + ')';
+        item.btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      });
+    }
+
+    document.querySelectorAll('.service-demos').forEach(list => {
+      const items = Array.from(list.children);
+      if (items.length <= SERVICE_LIST_LIMIT) return;
+
+      items.forEach((li, i) => {
+        if (i >= SERVICE_LIST_LIMIT) li.classList.add('is-extra');
+      });
+
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'service-demos-toggle';
+      btn.setAttribute('aria-expanded', 'false');
+
+      const text = document.createElement('span');
+      text.className = 'service-demos-toggle-text';
+      const count = document.createElement('span');
+      count.className = 'service-demos-toggle-count';
+      btn.appendChild(text);
+      btn.appendChild(document.createTextNode(' '));
+      btn.appendChild(count);
+
+      btn.addEventListener('click', () => {
+        list.classList.toggle('is-open');
+        refreshServiceListToggles();
+      });
+
+      list.insertAdjacentElement('afterend', btn);
+      serviceListToggles.push({ btn, list, total: items.length });
+    });
+
+    refreshServiceListToggles();
 
     /* ===========================
        INIT
